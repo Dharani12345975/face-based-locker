@@ -1,29 +1,88 @@
-A secure biometric authentication system developed using MATLAB that uses facial recognition to control locker access.
+The system captures live video through a webcam, detects and recognizes faces, and grants or denies access based on stored data.
 
-Over view:
-This project provides a digital security solution by identifying authorized users through face detection. It features a Graphical User Interface (GUI) for easy interaction and maintains a log of all entries.
 
-Tech Stack: 
-Software: MATLAB
-Toolboxes: Computer Vision Toolbox, Image Processing Toolbox
-Files: .m (Source Code), .fig (GUI Design), .mat (Feature Data)
+ Features
 
- Features:
-Live Face Detection: Captures and identifies faces in real-time.
-Database Management: Features
-Live Face Detection: Captures and identifies faces in real-time.
-Database Management: Stores facial features in features.mat for quick matching.
-Activity Logging: Automatically updates Entry_sheet.txt with access timestamps.
-User-Friendly GUI: Simple interface for registration and unlocking.
+ Real-time face detection and recognition
+ Secure locker access control
+ Stores authorized user facial data
+ Entry logging system with timestamps
+ User-friendly GUI interface
+ Fast matching using pre-stored features
 
- How to Setup:
-1. Clone this repository or download the source files.
-2. Open MATLAB and set the project folder as the Current Folder.
-3. Run main.m to launch the application.
-4. Follow the GUI prompts to register a face or unlock the system.
 
- Future Enhancements:
- Implementing Deep Learning (CNN) for higher accuracy.
- Adding multi-factor authentication (OTP + Face).
- Cloud integration for remote monitoring. Stores facial features in features.mat for quick matching.
-Activity Logging: Automatically updates Entry_sheet.txt wi…
+ Working Principle
+
+1. The system captures live video using a webcam
+2. Face detection is performed on each frame
+3. Extracted facial features are compared with stored data
+4. If a match is found → Access Granted ✅
+5. If no match → Access Denied ❌
+6. Entry details are logged in a file
+
+---
+
+ Tech Stack
+
+- Software: MATLAB
+- Toolboxes:
+  - Computer Vision Toolbox
+  - Image Processing Toolbox
+- Files Used:
+  - ".m" → Source code
+  - ".fig" → GUI design
+  - ".mat" → Stored feature data
+  - ".txt" → Entry logs
+
+
+
+ How to Run
+
+1. Open MATLAB
+2. Navigate to the project folder
+3. Ensure webcam is connected
+4. Run the file:
+   main.m
+5. The GUI will open and start face detection
+
+
+
+ Project Structure
+
+- "main.m" → Main execution file
+- "main.fig" → GUI layout
+- "features.mat" → Stored facial features
+- "Entry_sheet.txt" → Access logs
+- "codes/" → Supporting functions
+- "info.mat" → Additional data
+
+
+ Results
+
+ Real-time face detection achieved
+ Successfully identifies authorized users
+ Maintains entry logs with timestamps
+ Smooth GUI interaction
+
+
+
+ Requirements
+
+ MATLAB (R2018 or later recommended)
+ Computer Vision Toolbox
+ Image Processing Toolbox
+ Webcam
+
+
+ Future Improvements
+
+ Improve accuracy using deep learning models (e.g., CNN, VGG16)
+ Integrate cloud-based database
+ Mobile app connectivity
+ Add alert system for unauthorized access
+
+ Conclusion
+
+This project demonstrates a practical implementation of biometric security using facial recognition. It provides a reliable and efficient solution for secure access control systems.
+
+
